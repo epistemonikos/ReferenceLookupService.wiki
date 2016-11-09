@@ -19,6 +19,7 @@ Busca una referencia bibliográfica en CrossRef y Mendeley. Por defecto, retorna
    **Opcionales:**
 
    `get_all=[boolean]` Retorna TODOS los resultados, sin filtrar.
+   
    `get_both=[boolean]` Retorna el mejor resultado de cada uno de los servicios consultados.
 
 * **Solicitud Exitosa:**
