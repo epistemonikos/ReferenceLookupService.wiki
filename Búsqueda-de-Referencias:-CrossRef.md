@@ -43,7 +43,7 @@ En caso de no incluir un parámetro obligatorio, el servidor responde con un men
 **Código:** 400 BAD REQUEST <br />
 **Contenido:** `{"message": {"ref": "Missing required parameter in the post body or the query string"}}`
 
-
+---
 En caso de que la búsqueda sea infructuosa, retorna 404:
 
 **Código:** 404 NOT FOUND <br />
