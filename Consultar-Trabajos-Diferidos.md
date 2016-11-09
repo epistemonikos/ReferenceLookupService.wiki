@@ -34,6 +34,7 @@ En caso de que el job esté listo, el servidor retornará un código 200 junto a
     "result_ttl": 300,
     "timestamp": "1970-01-01T00:00:00"
 }
+```
 
 **Código:** 202 <br />
 **Contenido:**
@@ -46,8 +47,6 @@ En caso de que el job esté listo, el servidor retornará un código 200 junto a
     "result_ttl": 300,
     "timestamp": null
 }
-
-
 ```
 ###Solicitud Fallida
 
