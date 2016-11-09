@@ -16,7 +16,7 @@ Busca una referencia bibliográfica en CrossRef, y retorna el resultado más "co
 
 * `ref=[string]` La referencia a buscar.
 
-###Solicitud Exitosa:
+###Solicitud Exitosa
 
 En caso de éxito, el servidor retornará un código 200 y un JSON con el número de resultados y los resultados en el formato "estándar" de la API.
 
@@ -36,7 +36,7 @@ En caso de éxito, el servidor retornará un código 200 y un JSON con el númer
 }
 
 ```
-###Solicitud Fallida**
+###Solicitud Fallida
 
 En caso de no incluir un parámetro obligatorio, el servidor responde con un mensaje de error:
 
@@ -49,7 +49,7 @@ En caso de que la búsqueda sea infructuosa, retorna 404:
 **Código:** 404 NOT FOUND <br />
 **Contenido:** `{ "message": "No results found for query <query>."}`
 
-###Ejemplo:
+###Ejemplo
 
 Solicitud:
 ```bash
@@ -108,6 +108,6 @@ Respuesta:
 
 ```
 
-###Notas:
+###Notas
 
 El servicio puede retornar más mensajes de error que los detallados, sin embargo éstos sólo aparecerán en el caso de que fallen ambos servicios remotos.
