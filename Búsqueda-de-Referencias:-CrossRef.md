@@ -1,6 +1,3 @@
-##Búsqueda exclusiva en CrossRef
-----
-
 Busca una referencia bibliográfica en CrossRef, y retorna el resultado más "correcto".
 
 ###URL
