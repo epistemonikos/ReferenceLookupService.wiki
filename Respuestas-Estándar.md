@@ -9,7 +9,7 @@ Los endpoints normales (es decir, aquellos que retornan directamente y no operan
 }
 ```
 
-El campo *length* indica la cantidad de resultados, mientras que result contiene una lista de resultados (generalmente, referencias en [formato estándar](#Formato-Estándar-de-Referencias)).
+El campo *length* indica la cantidad de resultados, mientras que result contiene una lista de resultados (generalmente, referencias en [formato estándar](#formato-est%C3%A1ndar-de-referencias)).
 
 ## *Endpoints* Diferidos
 
