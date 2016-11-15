@@ -24,6 +24,8 @@ Este endpoint recibe un JSON con un elemento "refs" con una lista de referencias
 
 En caso de éxito, el servidor retornará un código 202 y un JSON con la información del *job* creado. El estado de éste puede ser consultado en el endpoint asignado.
 
+El formato de los resultados en el *job* es el de una lista de JSON estándar.
+
 **Código:** 202 <br />
 **Contenido:**
 
