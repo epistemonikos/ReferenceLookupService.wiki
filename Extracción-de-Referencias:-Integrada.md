@@ -60,7 +60,7 @@ Por ejemplo:
           "authors": [],
           ...
         }
-      }
+      ]
 }
 ```
 
