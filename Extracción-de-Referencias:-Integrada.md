@@ -57,7 +57,7 @@ Por ejemplo:
       "pubmed": [
         {
           "abstract": null,
-          "authors": []
+          "authors": [],
           ...
         }
       }
