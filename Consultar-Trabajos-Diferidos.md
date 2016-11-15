@@ -15,7 +15,7 @@ Consulta el estado de algún trabajo diferido creado por algún endpoint.
 
 ###Solicitud Exitosa
 
-En caso de que el job esté listo, el servidor retornará un código 200 junto a los resultados del job. En caso de que el job exista, pero no esté completado, retornará un código 202.
+En caso de que el job esté listo, el servidor retornará un código 200 junto a los resultados del job. En caso de que el job exista, pero no esté completado, retornará un código 202. El formato del resultado dependerá del job específico (consultar la página de la Wiki asociada al endpoint que creó el job).
 
 **Código:** 200 <br />
 **Contenido:**
