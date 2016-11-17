@@ -1,4 +1,4 @@
-Recibe un conjunto de identificadores (Pubmed ID, DOI, etc) y retorna las referencias asociadas a dicho ID.
+Recibe un 
 
 ###URL
 
