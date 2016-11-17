@@ -1,36 +1,15 @@
-Recibe un 
+
 
 ###URL
 
-`/api/v1/refs`
+`/api/v1/refs/pdf`
 
 ###Métodos:
-`POST`
+`GET\POST`
 
-###Parámetros URL
+###Parámetros
 
-####Opcionales:
-
-* `doi=[string]` DOI.
-
-* `pubmed=[integer]` Pubmed ID.
-
-###Parámetros JSON
-
-####Opcionales:
-
-* `doi=[string]` DOI.
-
-* `pubmed=[integer]` Pubmed ID.
-
-Ejemplo:
-```json
-{
-    "doi": "10.1053/Fj.gastro.2008.09.013",
-    "pubmed": 20634481
-}
-```
-
+* `pdf_file=[file]` Archivo pdf a extraer referencias.
 
 ###Solicitud Exitosa
 
@@ -70,7 +49,7 @@ Todo esto va dentro de la llave `result` del JSON de respuesta de [la consulta a
 
 Solicitud:
 ```bash
-$ curl "http://0.0.0.0:5001/api/v1/refs" -X POST -d '{"doi": "10.1053/Fj.gastro.2008.09.013","pubmed": 20634481}' -H 'Content-Type: application/json'
+$ curl "http://0.0.0.0:5001/api/v1/refs/pdf" -X POST -F "pdf_file=@/path_to_file/example.pdf"
 ```
 
 Respuesta:
