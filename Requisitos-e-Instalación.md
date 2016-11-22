@@ -47,3 +47,7 @@
     (venv)$ rq worker &
     (venv)$ gunicorn --workers 3 --bind 0.0.0.0:5000 reflookup.wsgi:app --error-logfile errors.log --pid /tmp/gunicorn.pid
     ```
+
+#Deploy
+
+El deploy está configurado para ejecutarse automáticamente a través de [Travis CI](https://travis-ci.org/). Basta con hacer push a Master, y si los tests pasan, Travis automáticamente hará un deploy al servidor.
