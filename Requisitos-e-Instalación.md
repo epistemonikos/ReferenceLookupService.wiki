@@ -27,3 +27,10 @@
     $ rvm install ruby-2.3.1
     $ rvm use 2.3.1
     ```
+
+4. Instalar la gema utilizada para la extracción de referencias desde archivos PDF:
+
+    ```bash
+    $ gem install pdf-reader -v 1.1.1
+    $ gem install pdf-extract
+    ```
