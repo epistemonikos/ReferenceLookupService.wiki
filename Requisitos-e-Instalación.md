@@ -3,5 +3,5 @@
 
 * [Python 3.5+](https://www.python.org/)
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
-* [Ruby](https://www.ruby-lang.org/en/)
-* [Redis 2.3.1+](http://redis.io/)
+* [Ruby 2.3.1+](https://www.ruby-lang.org/en/)
+* [Redis](http://redis.io/)
