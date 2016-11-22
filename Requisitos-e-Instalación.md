@@ -5,7 +5,7 @@
 * [Ruby 2.3.1+](https://www.ruby-lang.org/en/)
 * [Redis](http://redis.io/)
 
-![Powered by Python](https://www.python.org/static/community_logos/python-powered-w-200x80.png)
+![Powered by Python](https://www.python.org/static/community_logos/python-powered-w-200x80.png)![Redis](https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/Redis_Logo.svg/1280px-Redis_Logo.svg.png)
 
 #Instalación local para desarrollo
 0. Clonar el repositorio: `git clone git@github.com:epistemonikos/ReferenceLookupService.git`
