@@ -18,3 +18,12 @@
     ```
 
 2. Instalar librerías de Python: `(venv)$ pip install -r requirements.txt`
+3. Descargar y activar RVM (Ruby Version Manager) para trabajar con múltiples entornos de Ruby:
+
+    ```bash
+    $ curl -sSL https://get.rvm.io | bash
+    $ source "$HOME/.rvm/scripts/rvm"
+    $ rvm reload
+    $ rvm install ruby-2.3.1
+    $ rvm use 2.3.1
+    ```
