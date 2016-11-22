@@ -34,3 +34,11 @@
     $ gem install pdf-reader -v 1.1.1
     $ gem install pdf-extract
     ```
+
+5. Correr tests: `(venv)$ invoke test`
+
+6. Ejecutar el servicio localmente:
+    ```bash
+    (venv)$ rq worker &
+    (venv)$ python app_run.py
+    ```
