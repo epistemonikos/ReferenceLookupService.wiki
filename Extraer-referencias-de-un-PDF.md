@@ -1,4 +1,4 @@
-
+Endpoint designado a la extracción de referencias contenidos en el cuerpo de un documento PDF.
 
 ###URL
 
