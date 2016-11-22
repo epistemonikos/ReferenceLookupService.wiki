@@ -17,4 +17,4 @@
     $ . venv/bin/activate
     ```
 
-2. 
+2. Instalar librerías de Python: `(venv)$ pip install -r requirements.txt`
