@@ -42,3 +42,9 @@
     (venv)$ rq worker &
     (venv)$ python app_run.py
     ```
+
+7. Para ejecutarlo de manera más robusta (no en modo de Testing), se puede utilizar `gunicorn`:
+    ```bash
+    (venv)$ rq worker &
+    (venv)$ gunicorn --workers 3 --bind 0.0.0.0:5000 reflookup.wsgi:app --error-logfile errors.log --pid /tmp/gunicorn.pid
+    ```
