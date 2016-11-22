@@ -5,9 +5,9 @@ Endpoint designado a la extracción de referencias contenidos en el cuerpo de un
 `/api/v1/refs/pdf`
 
 ###Métodos:
-`GET\POST`
+`POST`
 
-###Parámetros
+###Parámetros del Formulario
 
 * `pdf_file=[file]` Archivo pdf a extraer referencias.
 
@@ -25,24 +25,7 @@ En caso de éxito, el servidor retornará un código 202 y un JSON con la inform
 }
 ```
 
-El formato del resultado en el *job* es el de un diccionario JSON con una llave por cada uno de los identificadores proporcionados en la solicitud. Los valores asociados a dichas llaves dependerán del resultado de la búsqueda -- en caso de encontrar algún error, el valor será un diccionario con una llave `error` y una descripción del problema. Por otro lado, en caso de un resultado positivo, dicho valor será una lista de las referencias en formato JSON estándar.
-Por ejemplo:
-
-```json
-{
-      "doi": {
-        "error": "404 - No references found for DOI 10.1053/Fj.gastro.2008.09.013"
-      },
-      "pubmed": [
-        {
-          "abstract": null,
-          "authors": [],
-          ...
-        }
-      ]
-}
-```
-
+El formato del resultado en el *job* es una lista de JSON estándar, uno por cada referencia identificada en el PDF.
 Todo esto va dentro de la llave `result` del JSON de respuesta de [la consulta al estado del *job* diferido.](https://github.com/epistemonikos/ReferenceLookupService/wiki/Consultar-Trabajos-Diferidos#solicitud-exitosa)
 
 ###Ejemplo
