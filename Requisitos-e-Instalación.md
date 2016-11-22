@@ -6,3 +6,13 @@
 * [Redis](http://redis.io/)
 
 ![Powered by Python](https://www.python.org/static/community_logos/python-powered-w-200x80.png)
+
+#Instalación local para desarrollo
+0. Clonar el repositorio: `git clone git@github.com:epistemonikos/ReferenceLookupService.git`
+1. Crear y activar el entorno virtual: 
+   ```bash
+   $ cd ReferenceLookupService
+   $ virtualenv --python=python3.5 ./venv
+   $ . venv/bin/activate
+   ```
+2. 
