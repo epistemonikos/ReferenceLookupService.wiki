@@ -3,3 +3,7 @@ Endpoint de búsqueda de referencias. Puede recibir cualquier número de referen
 ###URL
 
 `/api/v2/resolve`
+
+
+###Métodos:
+`GET`
