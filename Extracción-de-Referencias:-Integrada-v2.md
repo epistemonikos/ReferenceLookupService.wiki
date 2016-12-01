@@ -58,7 +58,7 @@ Todo esto va dentro de la llave `result` del JSON de respuesta de [la consulta a
 
 Solicitud:
 ```bash
-$ curl "http://0.0.0.0:5001/api/v2/extract" -X POST -d '{"doi": "10.1053/Fj.gastro.2008.09.013", "doi": "", "doi": "","pubmed": 20634481}' -H 'Content-Type: application/json'
+$ curl "http://0.0.0.0:5001/api/v2/extract" -X POST -d "doi=32424.32344?doi=34234?doi=sdf.23123?pmids=26732156"
 ```
 
 Respuesta:
