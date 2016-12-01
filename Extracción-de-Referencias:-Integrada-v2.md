@@ -2,7 +2,7 @@ Recibe un conjunto de identificadores (Pubmed ID, DOI, etc) y retorna las refere
 
 ###URL
 
-`/api/v1/refs`
+`/api/v2/extract`
 
 ###Métodos:
 `POST`
