@@ -46,9 +46,9 @@ Por ejemplo:
 
 ```json
 {
-        '<id_1>': [ <list of references> ],
-        '<id_2>': [ <list of references> ],
-        ...
+        "<id_1>": [ "<list of references>" ],
+        "<id_2>": [ "<list of references>" ],
+        "..."
     }
 ```
 
@@ -58,6 +58,7 @@ Todo esto va dentro de la llave `result` del JSON de respuesta de [la consulta a
 ###Solicitud Fallida
 
 En caso de no incluir ningún parámetro, el servicio retornará un código 400 Bad Request con la información del error.
+
 **Código:** 400 <br />
 **Contenido:**
 ```json
