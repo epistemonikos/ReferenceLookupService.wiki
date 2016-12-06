@@ -1,4 +1,6 @@
-Endpoint de búsqueda de referencias. Puede recibir cualquier número de referencias en texto plano; si es sólo una el endpoint trabaja de manera instantánea, y de otro modo se comporta de manera diferida.
+Endpoint de resolución de referencias. Puede recibir cualquier número de referencias en texto plano; si es sólo una el endpoint trabaja de manera instantánea, y de otro modo se comporta de manera diferida.
+
+La idea de este endpoint es realizar el workflow completo, es decir, tomar cada una de las referencias en texto plano y busca su información para generar un JSON estándar. A continuación se procede a buscar sus referencias respectivas. 
 
 ###URL
 
@@ -7,3 +9,37 @@ Endpoint de búsqueda de referencias. Puede recibir cualquier número de referen
 
 ###Métodos:
 `GET`
+
+###Parámetros URL
+
+`q=[string]` La referencia en texto plano a buscar. La solicitud puede contener cualquier número de referencias, las cuales se agruparán internamente en una lista.
+
+
+###Solicitud Exitosa
+
+Dada una solicitud exitosa, se entregará una id correspondiente al *job* asociado.
+
+
+**Código:** 202 <br />
+**Contenido:**
+
+```json
+{
+    "job": "IjY4Zjc3NjRkLTY...",
+    "submitted": "1970-01-01T00:00:00.000000+00:00"
+}
+```
+
+###Solicitud Fallida
+
+En caso de no incluir una referencia, el servidor responde con un mensaje de error:
+
+**Código:** 400 BAD REQUEST <br />
+**Contenido:**
+```json
+{
+    "message": {
+        "length": "Missing required parameter in the JSON body or the post body or the query string"
+    }
+}
+```
