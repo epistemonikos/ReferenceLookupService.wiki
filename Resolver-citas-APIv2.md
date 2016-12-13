@@ -43,3 +43,61 @@ En caso de no incluir una referencia, el servidor responde con un mensaje de err
     }
 }
 ```
+
+###Ejemplos
+
+En caso de consultar por el *job* y que este se encuentre terminado, se retorna un JSON con la información respectiva : 
+
+**Contenido:**
+```
+{
+  "result_ttl": 300,
+  "timestamp": "2016-12-13T14:53:22",
+  "result": [
+    {
+      "abstract": null,
+      "publication_type": {
+        "cited_medium": null,
+        "issn": "0717-6384",
+        "volume": "16",
+        "title": "Medwave",
+        "pagination": "e6438-e6438",
+        "issue": "Suppl2",
+        "year": 2016
+      },
+      "rating": {
+        "year": 1,
+        "authors": 0.95,
+        "total": 0.9874999999999999,
+        "title": 1
+      },
+      "ids": {
+        "embase": null,
+        "doi": "10.5867/medwave.2016.6438",
+        "pubmed": null,
+        "scopus": null
+      },
+      "references": {
+            "..."
+        }
+      },
+      "title": "Is racecadotril effective for acute diarrhea in children? -First update",
+      "language": null,
+      "authors": [
+        {
+          "given": "Josefina",
+          "family": "Sáez"
+        },
+        {
+          "given": "Lorena",
+          "family": "Cifuentes"
+        }
+      ],
+      "source": "CrossRef",
+      "type": "journal-article"
+    }
+  ],
+  "done": true,
+  "length": 1
+}
+```
