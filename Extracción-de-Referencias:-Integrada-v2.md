@@ -19,7 +19,7 @@ Recibe un conjunto de identificadores (Pubmed ID, DOI, etc) y retorna las refere
 
 Ejemplo:
 
-`<url>?doi=32424.32344?doi=34234?doi=sdf.23123?pmids=26732156`
+`https://refsolver.epistemonikos.org/api/v2/extract?doi=32424.32344?doi=34234?doi=sdf.23123?pmids=26732156`
 
 Esto trata los identificadores la búsqueda como una lista:
 
