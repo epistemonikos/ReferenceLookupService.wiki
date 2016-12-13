@@ -79,7 +79,6 @@ En caso de consultar por el *job* y que este se encuentre terminado, se retorna 
       },
       "references": {
             "..."
-        }
       },
       "title": "Is racecadotril effective for acute diarrhea in children? -First update",
       "language": null,
