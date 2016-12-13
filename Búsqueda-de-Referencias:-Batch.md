@@ -9,11 +9,10 @@ Busca un conjunto de referencias utilizando la búsqueda integrada, y retorna el
 
 ###Parámetros JSON
 
-Este endpoint recibe un JSON con un elemento "refs" con una lista de referencias a buscar, y un elemento "length" que indica el largo de dicha lista:
+Este endpoint recibe un JSON con un elemento "refs" con una lista de referencias a buscar:
 
 ```json
 {
-    "length": 1,
     "refs":[
         "gabriel rada"
     ]
@@ -54,7 +53,7 @@ En caso de no incluir un parámetro obligatorio, el servidor responde con un men
 
 Solicitud:
 ```bash
-$ curl "http://0.0.0.0:5001/api/v1/search/batch" -X POST -d '{"length":1, "refs":["gabriel rada"]}' -H 'Content-Type: application/json'
+$ curl "http://0.0.0.0:5001/api/v1/search/batch" -X POST -d '{"refs":["gabriel rada"]}' -H 'Content-Type: application/json'
 ```
 
 Respuesta:
