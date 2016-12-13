@@ -34,6 +34,10 @@ Cada cliente debe manejar siempre dos tokens, un token de acceso y uno de renova
 1. El token de acceso tiene por defecto un tiempo de vida de 300 segundos. Al caducar, debe utilizarse junto con el token de renovación para obtener un par nuevo.
 2. El token de renovación tienen por defecto un tiempo de vida de 24 horas. Al caducar, el cliente deberá iniciar sesión nuevamente y obtener un par nuevo.
 
+## Acceder a recursos protegidos:
+
+Para acceder a los recursos protegidos, deberá incluirse el header `Authorization: Bearer <access_token>`. **OJO:** El header debe ir formateado tal cual se especifica, con el keyword 'Bearer', de lo contrario el servidor no aceptará la autentificación aunque el token esté correcto.
+
 ##  Inicio de sesión:
 
 ###URL
