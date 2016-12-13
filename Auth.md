@@ -10,9 +10,9 @@ La creación de usuarios sólo puede hacerse de manera manual en el servidor mis
 cd /tmp/www_reflookup
 source ./venv/bin/activate
 ```
-3. Ejecutar el script interactivo de manejo de la base de datos y seleccionar la opción `(A)dd a new client.`:
+3. Ejecutar el script interactivo de manejo de la base de datos y seleccionar la opción `(A)dd a new client.` (también se puede ejecutar directamente la rutina de creación de usuario mediante `python db_manage.py new_user`):
 ```bash
-python db_manage.py
+python db_manage.py interactive
 
 Choose an option:
 - (C)reate database.
