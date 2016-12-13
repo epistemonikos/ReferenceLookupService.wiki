@@ -49,7 +49,7 @@ En caso de no incluir una referencia, el servidor responde con un mensaje de err
 En caso de consultar por el *job* y que este se encuentre terminado, se retorna un JSON con la información respectiva : 
 
 **Contenido:**
-```
+```json
 {
   "result_ttl": 300,
   "timestamp": "2016-12-13T14:53:22",
