@@ -7,7 +7,7 @@ Endpoint de búsqueda de referencias. Puede recibir cualquier número de referen
 ###Métodos
 `GET`|`POST`
 
-###Parámetros URL
+###Parámetros URL/JSON
 
 ####Obligatorios:
 
