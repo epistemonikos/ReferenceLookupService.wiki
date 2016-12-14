@@ -1,11 +1,11 @@
-Endpoint de búsqueda de referencias. Puede recibir cualquier número de referencias en texto plano; si es sólo una el endpoint trabaja de manera instantánea, y de otro modo se comporta de manera diferida.
+Endpoint de búsqueda de referencias. Puede recibir cualquier número de referencias en texto plano, y se ejecutan de manera diferida por defecto.
 
 ###URL
 
 `/api/v2/search`
 
 ###Métodos
-`GET`
+`GET`|`POST`
 
 ###Parámetros URL
 
@@ -18,11 +18,11 @@ Endpoint de búsqueda de referencias. Puede recibir cualquier número de referen
 
 `cr_only=[boolean]` Indicador de que sólo se desea obtener el mejor resultado de CrossRef.
 `md_only=[boolean]` Indicador de que sólo se desea obtener el mejor resultado de Mendeley.
-`dont_choose=[boolean]` Indica al servicio que no debe seleccionar el mejor resultado entre los dos mejores de Crossref y Mendeley, sino que debe retornar ambos.
+`sync=[boolean]` Indica que la solicitud debe realizarse de forma síncrona (OJO: lento!)
 
 ###Solicitud Exitosa
 
-Dependiendo del número de referencias en la solicitud, el servidor retornará ya sea un código 200 junto con el resultado de la resolución (en el caso de una solicitud con sólo una referencia), o un código 202 junto con un identificador de un *job* a ser consultado por los resultados de la solicitud.
+Dependiendo de si se especificó una solicitud síncrona o no, el servidor retornará ya sea un código 200 junto con el resultado de la resolución (en el caso de una solicitud síncrona), o un código 202 junto con un identificador de un *job* a ser consultado por los resultados de la solicitud.
 
 **Código:** 200 <br />
 **Contenido:**
@@ -61,7 +61,7 @@ En caso de no incluir un parámetro obligatorio, el servidor responde con un men
 ```json
 {
     "message": {
-        "length": "Missing required parameter in the JSON body"
+        "q": "Missing required parameter in the JSON body"
     }
 }
 ```
@@ -69,7 +69,7 @@ En caso de no incluir un parámetro obligatorio, el servidor responde con un men
 
 Solicitud Instantánea:
 ```bash
-$ curl "http://0.0.0.0:5001/api/v2/search?q=gabriel%20olguin"
+$ curl "http://0.0.0.0:5001/api/v2/search?q=gabriel%20olguin&sync=true"
 ```
 
 Respuesta:
