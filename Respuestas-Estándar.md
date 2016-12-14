@@ -71,6 +71,9 @@ El servicio maneja un formato estándar de JSON para todas las referencias retor
             "family": str
         }
     ],
-    "source": str
+    "source": str,
+    "md5": str
 }
 ```
+
+Nótese que `md5` no se refiere al MD5 del JSON, sino de la cita original con la cual se buscó dicho JSON. Esto es para fines de identificar qué JSON corresponde a qué referencia.
